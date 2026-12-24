@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Rust build artifacts
+**/target/
+
+# Benchmark/profile output
+*.prof
+*.pstats
+benchmark-results/
+profile-results/
+
+# User audio and media (do not commit private recordings)
+*.wav
+*.wave
+*.flac
+*.mp3
+*.ogg
+*.aiff
+*.aif
+*.m4a
+*.aac
+*.mp4
+*.mov
+
+# Model weights and caches
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+models/
+model-cache/
+.cache/
+huggingface/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
